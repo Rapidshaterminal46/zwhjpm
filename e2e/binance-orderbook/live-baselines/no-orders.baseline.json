@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-08-26T20:14:42.922Z",
+  "environment": {
+    "browser": "Chrome 151.0.0.0",
+    "os": "macOS (MacIntel)",
+    "route": "https://www.binance.com/zh-CN/futures/HYPEUSDT",
+    "symbol": "HYPEUSDT",
+    "userscriptSha256": "f4bb60af07044e21f684d1978535795363ade1c240dde0de6b904767cfa87a18",
+    "userscriptVersion": "2.7.126"
+  },
+  "scenarios": [
+    {
+      "name": "cancel-current-symbol-no-orders",
+      "parameters": {
+        "kind": "no-orders"
+      },
+      "sampleCount": 3,
+      "segmentsMs": {
+        "clickToFirstFeedback": {
+          "min": 5.599999904632568,
+          "median": 6.6000001430511475,
+          "p95": 7.5,
+          "max": 7.5
+        },
+        "clickToFinalReady": {
+          "min": 6,
+          "median": 7,
+          "p95": 7.8999998569488525,
+          "max": 7.8999998569488525
+        }
+      },
+      "maxLongTaskMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "maxLongAnimationFrameMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    }
+  ],
+  "comparisonPolicy": {
+    "absoluteToleranceMs": 50,
+    "medianRatio": 1.5,
+    "p95Ratio": 1.5
+  }
+}
